@@ -1,0 +1,27 @@
+{
+  "users": [],
+  "attractions": [
+    {
+      "id": 1,
+      "title": "Эйфелева башня",
+      "description": "Самая узнаваемая архитектурная достопримечательность Парижа",
+      "location": "Париж, Франция",
+      "image": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=400",
+      "user": "admin",
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "title": "Колизей",
+      "description": "Амфитеатр в Риме, одно из самых больших сооружений Древнего мира",
+      "location": "Рим, Италия",
+      "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w-400",
+      "user": "admin",
+      "rating": 4.7
+    }
+  ],
+  "trips": [],
+  "markers": [],
+  "friends": [],
+  "messages": []
+}
